@@ -55,7 +55,9 @@ TODO: Explain how the whole app can be build as an APK.
 
 ### Test
 
-TODO: Explain how unit- or integration tests can be executed.
+```sh
+./gradlew test --rerun-tasks
+```
 
 ### Run
 
